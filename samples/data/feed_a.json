@@ -1,0 +1,5 @@
+[
+  {"id": 1, "name": "Acme", "plan": "pro", "active": true},
+  {"id": 2, "name": "Beta LLC", "plan": "starter", "active": true},
+  {"id": 3, "name": "Gamma", "plan": "pro", "active": false}
+]

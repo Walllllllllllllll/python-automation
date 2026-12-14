@@ -1,0 +1,25 @@
+{
+  "only_left": [
+    "1"
+  ],
+  "only_right": [
+    "4"
+  ],
+  "conflicts": [
+    {
+      "id": "2",
+      "left": {
+        "id": 2,
+        "name": "Beta LLC",
+        "plan": "starter",
+        "active": true
+      },
+      "right": {
+        "id": 2,
+        "name": "Beta LLC",
+        "plan": "growth",
+        "active": true
+      }
+    }
+  ]
+}
